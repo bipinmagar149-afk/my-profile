@@ -1,0 +1,150 @@
+/* Shared styles for all Student Portal pages */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #d5ee6f;
+    color: #07a7f7;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+.portal-header {
+    background: #0a088c;
+    color: rgb(223, 132, 132);
+    padding: 28px 16px;
+}
+
+.portal-header h1 {
+    margin: 0;
+    font-size: 2.2rem;
+    font-weight: 700;
+}
+
+.portal-header p {
+    margin: 6px 0 0;
+    font-size: 1.05rem;
+}
+
+nav.w3-bar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+nav .w3-button {
+    padding: 12px 22px;
+}
+
+main.w3-content {
+    max-width: 1050px;
+    width: 94%;
+    min-height: 65vh;
+    padding-bottom: 28px;
+}
+
+section {
+    border-radius: 8px;
+    margin-bottom: 22px;
+}
+
+section h2 {
+    color: #db5eab;
+    border-bottom: 2px solid #d9e8eb;
+    padding-bottom: 8px;
+}
+
+.profile-image {
+    width: 190px;
+    max-width: 40%;
+    height: auto;
+    float: left;
+    margin: 5px 22px 12px 0;
+    border-radius: 8px;
+    border: 3px solid #e3edef;
+}
+
+.clear {
+    clear: both;
+}
+
+.info-box {
+    background: #eaf4f5;
+    border-radius: 6px;
+    padding: 14px;
+    margin-bottom: 12px;
+    min-height: 180px;
+}
+
+.info-box h3 {
+    color: #c7ac93;
+    margin-top: 0;
+}
+
+label {
+    font-weight: 600;
+}
+
+input, select {
+    margin-top: 5px;
+}
+
+fieldset {
+    border: 1px solid #c8d5d8;
+    border-radius: 6px;
+}
+
+legend {
+    font-weight: 700;
+    padding: 0 8px;
+}
+
+.form-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.table-caption {
+    text-align: left;
+    font-weight: 700;
+    padding: 10px 0;
+}
+
+footer {
+    background: #263238;
+    color: white;
+    padding: 12px;
+    margin-top: 24px;
+}
+
+@media (max-width: 600px) {
+    .portal-header h1 {
+        font-size: 1.7rem;
+    }
+
+    nav.w3-bar {
+        display: block;
+    }
+
+    nav .w3-button {
+        display: block;
+        width: 100%;
+        text-align: center;
+    }
+
+    .profile-image {
+        float: none;
+        display: block;
+        max-width: 75%;
+        width: 190px;
+        margin: 0 auto 16px;
+    }
+
+    .info-box {
+        min-height: auto;
+    }
+}
